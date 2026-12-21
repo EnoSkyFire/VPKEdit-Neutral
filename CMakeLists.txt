@@ -13,6 +13,12 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake/helpers")
 include(CS_All)
 include(GNUInstallDirs)
 
+# Override sourcepp's bcdec pin: its pinned commit is no longer on any branch, so clones can't find it
+include(FetchContent)
+FetchContent_Declare(bcdec
+        GIT_REPOSITORY https://github.com/craftablescience/bcdec.git
+        GIT_TAG c3542bb56443d2b1f596127200b062b6ee2888c2)
+
 # extra metadata variables
 set(PROJECT_NAME_PRETTY "VPKEdit")
 cs_version_pretty() # PROJECT_VERSION_PRETTY
