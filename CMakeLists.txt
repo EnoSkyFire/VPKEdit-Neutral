@@ -43,6 +43,12 @@ cs_configure_defaults(VPKEDIT_USE_LTO)
 
 # shared code
 cs_include_directory(ext)
+
+# libtommath only builds on MSVC when the compiler removes its unused Linux/BSD random-number code.
+# Link-time optimization stops that, so the linker looks for Linux-only functions. Build it without LTO.
+if(MSVC AND TARGET tommath)
+    set_target_properties(tommath PROPERTIES INTERPROCEDURAL_OPTIMIZATION OFF)
+endif()
 configure_file("${CMAKE_CURRENT_SOURCE_DIR}/src/shared/Config.h.in" "${CMAKE_CURRENT_SOURCE_DIR}/src/shared/Config.h")
 
 # cs_configure_target wrapper to have a custom icon and manifest path
