@@ -7,7 +7,7 @@ VPKEdit is an open source MIT-licensed tool that can create, extract from, previ
 
 <div>
   <a href="https://github.com/EnoSkyFire/VPKEdit-Neutral/blob/main/LICENSE" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/license/craftablescience/VPKEdit?label=license" alt="License" /></a>
-  <a href="https://github.com/EnoSkyFire/VPKEdit-Neutral/actions" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/actions/workflow/status/craftablescience/VPKEdit/build.yml?branch=main&label=builds" alt="Workflow Status" /></a>
+  <a href="https://github.com/EnoSkyFire/VPKEdit-Neutral/actions" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/github/actions/workflow/status/EnoSkyFire/VPKEdit-Neutral/build.yml?branch=main&label=builds" alt="Workflow Status" /></a>
   <a href="https://discord.gg/ASgHFkX" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/discord/678074864346857482?label=discord&logo=Discord&logoColor=%23FFFFFF" alt="Discord" /></a>
   <a href="https://ko-fi.com/craftablescience" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/donate-006dae?label=ko-fi&logo=ko-fi" alt="Ko-Fi" /></a>
 </div>
