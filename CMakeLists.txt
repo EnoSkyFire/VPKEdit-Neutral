@@ -13,14 +13,15 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/cmake/helpers")
 include(CS_All)
 include(GNUInstallDirs)
 
-# Override sourcepp's pins for libraries whose pinned commits are no longer on any branch, so clones can't find them
+# sourcepp pins bcdec and minizip-ng to commits that are no longer on any branch, so a git clone can't
+# check them out. GitHub still serves those exact commits as archives, so download the same code that way.
 include(FetchContent)
 FetchContent_Declare(bcdec
-        GIT_REPOSITORY https://github.com/craftablescience/bcdec.git
-        GIT_TAG c3542bb56443d2b1f596127200b062b6ee2888c2)
+        URL https://github.com/craftablescience/bcdec/archive/59441e17ba36b7d7eef336aeedc62e01d0cdcd5a.tar.gz
+        DOWNLOAD_EXTRACT_TIMESTAMP TRUE)
 FetchContent_Declare(minizip-ng
-        GIT_REPOSITORY https://github.com/craftablescience/minizip-ng.git
-        GIT_TAG 2235fcc1d77e0f660b3101e2a30f81f82dfdc7f3)
+        URL https://github.com/craftablescience/minizip-ng/archive/de1f8bba0b7dbd0920289768edad8d878c95421f.tar.gz
+        DOWNLOAD_EXTRACT_TIMESTAMP TRUE)
 
 # extra metadata variables
 set(PROJECT_NAME_PRETTY "VPKEdit")

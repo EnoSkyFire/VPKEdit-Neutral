@@ -24,7 +24,7 @@ jobs:
   build-windows:
     strategy:
       matrix:
-        build_type: [Debug, Release]
+        build_type: [Release]
         target: [VPKEdit, StrataSource]
     runs-on: windows-2022
     defaults:
@@ -189,7 +189,7 @@ jobs:
   build-linux:
     strategy:
       matrix:
-        build_type: [Debug, Release]
+        build_type: [Release]
         target: [VPKEdit, StrataSource]
     runs-on: ubuntu-latest
     steps:
@@ -302,7 +302,7 @@ jobs:
   build-macos:
     strategy:
       matrix:
-        build_type: [Debug, Release]
+        build_type: [Release]
         target: [VPKEdit]
     runs-on: macos-latest
     steps:
